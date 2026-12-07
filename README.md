@@ -47,11 +47,19 @@ On first start, Settings → About offers **Add to the applications menu** (and 
 <div align="center">
 <table>
   <tr>
+    <td align="center" colspan="2"><img src="./.github/assets/linux/room.webp" alt="A Katsodi room on Linux with the player and the chat" /><br/><sub><b>A room: player, chat and the people in it</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="./.github/assets/linux/rooms.webp" alt="Katsodi Rooms on Linux" /><br/><sub><b>Rooms</b></sub></td>
     <td align="center" width="50%"><img src="./.github/assets/linux/fandoms.webp" alt="Katsodi Fandoms on Linux" /><br/><sub><b>Fandoms</b></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="50%"><img src="./.github/assets/linux/music.webp" alt="Katsodi Music on Linux" /><br/><sub><b>Music</b></sub></td>
+    <td align="center" width="50%"><img src="./.github/assets/linux/search.webp" alt="Katsodi search for блич on Linux" /><br/><sub><b>Search</b></sub></td>
   </tr>
 </table>
-<sub>Screenshots: Ubuntu 26.04, Wayland.</sub>
+<sub>Screenshots: Ubuntu 26.04, Wayland.</sub><br/>
+<sub>The film in the room is <a href="https://peach.blender.org/">Big Buck Bunny</a> © Blender Foundation, CC BY 3.0. The chat in it is sample text.</sub>
 </div>
 
 ---
