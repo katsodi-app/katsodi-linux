@@ -25,7 +25,10 @@
 
 ## Download
 
-Get the AppImage from **[Releases](https://github.com/katsodi-app/katsodi-linux/releases/latest)** or from the button on [katsodi.watch/overview](https://katsodi.watch/overview). The first Linux release is still being prepared; until it appears there, [build the app from source](#getting-started).
+> [!WARNING]
+> **Beta.** The Linux app is in active development: every download is a beta test. Expect rough edges, and tell us what breaks in [Issues](https://github.com/katsodi-app/katsodi-linux/issues) or on [Discord](https://discord.gg/hDpZq49wCU).
+
+Get the AppImage from **[Releases](https://github.com/katsodi-app/katsodi-linux/releases/latest)** or from the button on [katsodi.watch/overview](https://katsodi.watch/overview), or [build the app from source](#getting-started).
 
 ```bash
 chmod +x Katsodi-*-x86_64.AppImage
@@ -197,8 +200,8 @@ Not finished yet: sharing sound through PipeWire (the switch is hidden until it 
 | --- | --- | --- |
 | Web | [katsodi-app/katsodi-web](https://github.com/katsodi-app/katsodi-web) | [katsodi.watch](https://katsodi.watch) |
 | Windows | [katsodi-app/katsodi-desktop](https://github.com/katsodi-app/katsodi-desktop) | [Katsodi-Setup.exe](https://github.com/katsodi-app/katsodi-desktop/releases/latest) |
-| Linux | this repository | [AppImage](https://github.com/katsodi-app/katsodi-linux/releases/latest) |
-| Android | [katsodi-app/katsodi-mobile-android](https://github.com/katsodi-app/katsodi-mobile-android) | [Katsodi.apk](https://github.com/katsodi-app/katsodi-mobile-android/releases/latest) |
+| Linux | this repository | [AppImage](https://github.com/katsodi-app/katsodi-linux/releases/latest) (beta) |
+| Android | [katsodi-app/katsodi-mobile-android](https://github.com/katsodi-app/katsodi-mobile-android) | [Katsodi.apk](https://github.com/katsodi-app/katsodi-mobile-android/releases/latest) (beta) |
 
 There is no iOS version yet.
 
