@@ -1,0 +1,5 @@
+Fandom posters: sources and licences are listed on the Katsodi credits page
+(/credits) and in src/data/fandom-posters.json of the repository.
+
+The window backdrop is drawn by the application (shaders/backdrop.frag);
+it contains no photographs.
